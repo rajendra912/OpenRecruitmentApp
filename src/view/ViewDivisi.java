@@ -26,19 +26,331 @@ public class ViewDivisi extends javax.swing.JPanel {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
+        TabKelolaDivisi = new javax.swing.JPanel();
+        KontainerFormInput2 = new javax.swing.JPanel();
+        jLabel7 = new javax.swing.JLabel();
+        jLabel8 = new javax.swing.JLabel();
+        jLabel9 = new javax.swing.JLabel();
+        jLabel10 = new javax.swing.JLabel();
+        BtnSimpan2 = new javax.swing.JButton();
+        BtnEdit2 = new javax.swing.JButton();
+        BtnBatal2 = new javax.swing.JButton();
+        BtnHapus2 = new javax.swing.JButton();
+        TxtIdDivisi = new javax.swing.JTextField();
+        TxtNamaDivisi = new javax.swing.JTextField();
+        TxtKuota = new javax.swing.JTextField();
+        KontainerDaftarKandidat2 = new javax.swing.JPanel();
+        jLabel11 = new javax.swing.JLabel();
+        jScrollPane2 = new javax.swing.JScrollPane();
+        Tabel2 = new javax.swing.JTable();
+
+        KontainerFormInput2.setBackground(new java.awt.Color(0, 0, 0));
+
+        jLabel7.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jLabel7.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel7.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        jLabel7.setText("FORM INPUT");
+        jLabel7.setToolTipText("");
+
+        jLabel8.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jLabel8.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel8.setText("ID Divisi:");
+
+        jLabel9.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jLabel9.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel9.setText("Nama Divisi:");
+
+        jLabel10.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jLabel10.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel10.setText("Kuota:");
+
+        BtnSimpan2.setBackground(new java.awt.Color(0, 255, 0));
+        BtnSimpan2.setText("Simpan");
+        BtnSimpan2.addActionListener(this::BtnSimpan2ActionPerformed);
+
+        BtnEdit2.setText("Edit");
+        BtnEdit2.addActionListener(this::BtnEdit2ActionPerformed);
+
+        BtnBatal2.setText("Batal");
+        BtnBatal2.addActionListener(this::BtnBatal2ActionPerformed);
+
+        BtnHapus2.setBackground(new java.awt.Color(255, 0, 51));
+        BtnHapus2.setText("Hapus");
+        BtnHapus2.addActionListener(this::BtnHapus2ActionPerformed);
+
+        javax.swing.GroupLayout KontainerFormInput2Layout = new javax.swing.GroupLayout(KontainerFormInput2);
+        KontainerFormInput2.setLayout(KontainerFormInput2Layout);
+        KontainerFormInput2Layout.setHorizontalGroup(
+            KontainerFormInput2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(KontainerFormInput2Layout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(KontainerFormInput2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(jLabel7, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addGroup(KontainerFormInput2Layout.createSequentialGroup()
+                        .addGroup(KontainerFormInput2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(jLabel8)
+                            .addComponent(jLabel9)
+                            .addComponent(jLabel10))
+                        .addGap(19, 19, 19)
+                        .addGroup(KontainerFormInput2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(TxtKuota)
+                            .addComponent(TxtNamaDivisi)
+                            .addComponent(TxtIdDivisi)))
+                    .addGroup(KontainerFormInput2Layout.createSequentialGroup()
+                        .addComponent(BtnSimpan2, javax.swing.GroupLayout.PREFERRED_SIZE, 139, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 143, Short.MAX_VALUE)
+                        .addComponent(BtnEdit2, javax.swing.GroupLayout.PREFERRED_SIZE, 139, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(BtnBatal2, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(BtnHapus2, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addContainerGap())
+        );
+        KontainerFormInput2Layout.setVerticalGroup(
+            KontainerFormInput2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(KontainerFormInput2Layout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(jLabel7)
+                .addGap(18, 18, 18)
+                .addGroup(KontainerFormInput2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabel8)
+                    .addComponent(TxtIdDivisi, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(18, 18, 18)
+                .addGroup(KontainerFormInput2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabel9)
+                    .addComponent(TxtNamaDivisi, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(18, 18, 18)
+                .addGroup(KontainerFormInput2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabel10)
+                    .addComponent(TxtKuota, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(91, 91, 91)
+                .addGroup(KontainerFormInput2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(BtnSimpan2)
+                    .addComponent(BtnEdit2))
+                .addGap(18, 18, 18)
+                .addComponent(BtnBatal2)
+                .addGap(12, 12, 12)
+                .addComponent(BtnHapus2)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+        );
+
+        KontainerDaftarKandidat2.setBackground(new java.awt.Color(0, 0, 0));
+
+        jLabel11.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jLabel11.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel11.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        jLabel11.setText("DAFTAR KANDIDAT");
+        jLabel11.setToolTipText("");
+
+        jScrollPane2.setToolTipText("");
+
+        Tabel2.setModel(new javax.swing.table.DefaultTableModel(
+            new Object [][] {
+                {null, null, null},
+                {null, null, null},
+                {null, null, null},
+                {null, null, null}
+            },
+            new String [] {
+                "ID", "Nama Divisi", "Kuota"
+            }
+        ));
+        Tabel2.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                Tabel2MouseClicked(evt);
+            }
+        });
+        jScrollPane2.setViewportView(Tabel2);
+
+        javax.swing.GroupLayout KontainerDaftarKandidat2Layout = new javax.swing.GroupLayout(KontainerDaftarKandidat2);
+        KontainerDaftarKandidat2.setLayout(KontainerDaftarKandidat2Layout);
+        KontainerDaftarKandidat2Layout.setHorizontalGroup(
+            KontainerDaftarKandidat2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(KontainerDaftarKandidat2Layout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(KontainerDaftarKandidat2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(jLabel11, javax.swing.GroupLayout.DEFAULT_SIZE, 471, Short.MAX_VALUE)
+                    .addComponent(jScrollPane2, javax.swing.GroupLayout.DEFAULT_SIZE, 471, Short.MAX_VALUE))
+                .addContainerGap())
+        );
+        KontainerDaftarKandidat2Layout.setVerticalGroup(
+            KontainerDaftarKandidat2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(KontainerDaftarKandidat2Layout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(jLabel11)
+                .addGap(18, 18, 18)
+                .addComponent(jScrollPane2, javax.swing.GroupLayout.DEFAULT_SIZE, 590, Short.MAX_VALUE)
+                .addContainerGap())
+        );
+
+        javax.swing.GroupLayout TabKelolaDivisiLayout = new javax.swing.GroupLayout(TabKelolaDivisi);
+        TabKelolaDivisi.setLayout(TabKelolaDivisiLayout);
+        TabKelolaDivisiLayout.setHorizontalGroup(
+            TabKelolaDivisiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(TabKelolaDivisiLayout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(KontainerFormInput2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(KontainerDaftarKandidat2, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addContainerGap())
+        );
+        TabKelolaDivisiLayout.setVerticalGroup(
+            TabKelolaDivisiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, TabKelolaDivisiLayout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(TabKelolaDivisiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                    .addComponent(KontainerFormInput2, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(KontainerDaftarKandidat2, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addContainerGap())
+        );
+
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(this);
         this.setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 400, Short.MAX_VALUE)
+            .addGap(0, 934, Short.MAX_VALUE)
+            .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                .addGroup(layout.createSequentialGroup()
+                    .addGap(0, 0, Short.MAX_VALUE)
+                    .addComponent(TabKelolaDivisi, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addGap(0, 0, Short.MAX_VALUE)))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 300, Short.MAX_VALUE)
+            .addGap(0, 649, Short.MAX_VALUE)
+            .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                .addGroup(layout.createSequentialGroup()
+                    .addGap(0, 0, Short.MAX_VALUE)
+                    .addComponent(TabKelolaDivisi, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addGap(0, 0, Short.MAX_VALUE)))
         );
     }// </editor-fold>//GEN-END:initComponents
 
+    private void BtnSimpan2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_BtnSimpan2ActionPerformed
+        // 1. Validasi Input Kosong
+        if (TxtNIM.getText().trim().isEmpty() || TxtNama.getText().trim().isEmpty() || TxtJurusan.getText().trim().isEmpty()) {
+            javax.swing.JOptionPane.showMessageDialog(this, "Kesalahan: Semua kolom (NIM, Nama, Jurusan) wajib diisi!");
+            return; // Hentikan proses
+        }
+
+        // 2. Tangkap data dari UI dan masukkan ke Model
+        Kandidat k = new Kandidat(TxtNIM.getText(), TxtNama.getText(), TxtJurusan.getText());
+        KandidatDAO dao = new KandidatDAO();
+
+        // 3. Eksekusi query Insert
+        if (dao.insert(k)) {
+            javax.swing.JOptionPane.showMessageDialog(this, "Data Kandidat berhasil disimpan!");
+            loadDataKandidat(); // Refresh tabel
+            bersihkanFormKandidat(); // Kosongkan form
+        } else {
+            javax.swing.JOptionPane.showMessageDialog(this, "Gagal menyimpan data. Pastikan NIM belum terdaftar.");
+        }
+        try {
+            int kuota = Integer.parseInt(TxtKuota.getText());
+            Divisi d = new Divisi(0, TxtNamaDivisi.getText(), kuota); // 0 karena Auto Increment
+            if (new DivisiDAO().insert(d)) {
+                javax.swing.JOptionPane.showMessageDialog(this, "Berhasil disimpan!");
+                loadDataDivisi(); bersihkanFormDivisi(); loadComboBoxDivisi(); // Refresh dropdown seleksi
+            }
+        } catch (NumberFormatException e) {
+            javax.swing.JOptionPane.showMessageDialog(this, "Kuota harus berupa angka bulat!");
+        }
+    }//GEN-LAST:event_BtnSimpan2ActionPerformed
+
+    private void BtnEdit2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_BtnEdit2ActionPerformed
+        if (TxtNIM.getText().trim().isEmpty()) {
+            javax.swing.JOptionPane.showMessageDialog(this, "Pilih data dari tabel terlebih dahulu untuk diedit!");
+            return;
+        }
+
+        Kandidat k = new Kandidat(TxtNIM.getText(), TxtNama.getText(), TxtJurusan.getText());
+        KandidatDAO dao = new KandidatDAO();
+
+        if (dao.update(k)) {
+            javax.swing.JOptionPane.showMessageDialog(this, "Data Kandidat berhasil diperbarui!");
+            loadDataKandidat();
+            bersihkanFormKandidat();
+        } else {
+            javax.swing.JOptionPane.showMessageDialog(this, "Gagal memperbarui data.");
+        }
+        try {
+            int id = Integer.parseInt(TxtIdDivisi.getText());
+            int kuota = Integer.parseInt(TxtKuota.getText());
+            Divisi d = new Divisi(id, TxtNamaDivisi.getText(), kuota);
+            if (new DivisiDAO().update(d)) {
+                javax.swing.JOptionPane.showMessageDialog(this, "Berhasil diperbarui!");
+                loadDataDivisi(); bersihkanFormDivisi(); loadComboBoxDivisi();
+            }
+        } catch (Exception e) {
+            javax.swing.JOptionPane.showMessageDialog(this, "Pilih data dari tabel dan pastikan kuota berupa angka!");
+        }
+    }//GEN-LAST:event_BtnEdit2ActionPerformed
+
+    private void BtnBatal2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_BtnBatal2ActionPerformed
+        bersihkanFormKandidat();
+        bersihkanFormDivisi();
+    }//GEN-LAST:event_BtnBatal2ActionPerformed
+
+    private void BtnHapus2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_BtnHapus2ActionPerformed
+        String nim = TxtNIM.getText().trim();
+        if (nim.isEmpty()) {
+            javax.swing.JOptionPane.showMessageDialog(this, "Pilih data dari tabel terlebih dahulu untuk dihapus!");
+            return;
+        }
+
+        // Dialog Konfirmasi Tingkat Tinggi
+        int konfirmasi = javax.swing.JOptionPane.showConfirmDialog(this,
+            "PERINGATAN: Menghapus kandidat ini juga akan MENGHAPUS PERMANEN seluruh riwayat pendaftaran dan seleksinya. \n\nApakah Anda sangat yakin?",
+            "Konfirmasi Hapus Data",
+            javax.swing.JOptionPane.YES_NO_OPTION,
+            javax.swing.JOptionPane.WARNING_MESSAGE);
+
+        if (konfirmasi == javax.swing.JOptionPane.YES_OPTION) {
+            KandidatDAO dao = new KandidatDAO();
+            if (dao.delete(nim)) {
+                javax.swing.JOptionPane.showMessageDialog(this, "Data beserta riwayat seleksinya berhasil dihapus.");
+                loadDataKandidat();
+                bersihkanFormKandidat();
+            } else {
+                javax.swing.JOptionPane.showMessageDialog(this, "Gagal menghapus data.");
+            }
+        }
+        if (TxtIdDivisi.getText().isEmpty()) return;
+        if (konfirmasi == javax.swing.JOptionPane.YES_OPTION) {
+            int id = Integer.parseInt(TxtIdDivisi.getText());
+            if (new DivisiDAO().delete(id)) {
+                javax.swing.JOptionPane.showMessageDialog(this, "Divisi terhapus.");
+                loadDataDivisi(); bersihkanFormDivisi(); loadComboBoxDivisi();
+            }
+        }
+    }//GEN-LAST:event_BtnHapus2ActionPerformed
+
+    private void Tabel2MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_Tabel2MouseClicked
+        int baris = Tabel2.getSelectedRow();
+        if (baris != -1) {
+            TxtIdDivisi.setText(Tabel2.getValueAt(baris, 0).toString());
+            TxtNamaDivisi.setText(Tabel2.getValueAt(baris, 1).toString());
+            TxtKuota.setText(Tabel2.getValueAt(baris, 2).toString());
+            TxtIdDivisi.setEnabled(false); // Kunci ID
+        }
+    }//GEN-LAST:event_Tabel2MouseClicked
+
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton BtnBatal2;
+    private javax.swing.JButton BtnEdit2;
+    private javax.swing.JButton BtnHapus2;
+    private javax.swing.JButton BtnSimpan2;
+    private javax.swing.JPanel KontainerDaftarKandidat2;
+    private javax.swing.JPanel KontainerFormInput2;
+    private javax.swing.JPanel TabKelolaDivisi;
+    private javax.swing.JTable Tabel2;
+    private javax.swing.JTextField TxtIdDivisi;
+    private javax.swing.JTextField TxtKuota;
+    private javax.swing.JTextField TxtNamaDivisi;
+    private javax.swing.JLabel jLabel10;
+    private javax.swing.JLabel jLabel11;
+    private javax.swing.JLabel jLabel7;
+    private javax.swing.JLabel jLabel8;
+    private javax.swing.JLabel jLabel9;
+    private javax.swing.JScrollPane jScrollPane2;
     // End of variables declaration//GEN-END:variables
 }
