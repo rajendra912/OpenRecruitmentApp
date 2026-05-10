@@ -26,19 +26,390 @@ public class ViewSeleksi extends javax.swing.JPanel {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
+        TabSeleksi = new javax.swing.JPanel();
+        KontainerRegistrasiSeleksi = new javax.swing.JPanel();
+        jLabel12 = new javax.swing.JLabel();
+        jLabel15 = new javax.swing.JLabel();
+        jLabel16 = new javax.swing.JLabel();
+        PlhDivisi = new javax.swing.JComboBox<>();
+        TxtKandidatAuto = new javax.swing.JTextField();
+        CariKandidat = new javax.swing.JButton();
+        BtnDaftarkan = new javax.swing.JButton();
+        KontainerDataSeleksi = new javax.swing.JPanel();
+        jLabel13 = new javax.swing.JLabel();
+        jScrollPane3 = new javax.swing.JScrollPane();
+        Tabel3 = new javax.swing.JTable();
+        KontainerPanelSkoring = new javax.swing.JPanel();
+        jLabel14 = new javax.swing.JLabel();
+        jLabel17 = new javax.swing.JLabel();
+        jLabel18 = new javax.swing.JLabel();
+        jLabel19 = new javax.swing.JLabel();
+        TxtNamaPewawancara = new javax.swing.JTextField();
+        TxtSkor = new javax.swing.JTextField();
+        PlhStatusAkhir = new javax.swing.JComboBox<>();
+        BtnSimpanPenilaian = new javax.swing.JButton();
+
+        KontainerRegistrasiSeleksi.setBackground(new java.awt.Color(0, 0, 0));
+
+        jLabel12.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jLabel12.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel12.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        jLabel12.setText("Registrasi Seleksi");
+
+        jLabel15.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jLabel15.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel15.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
+        jLabel15.setText("Kandidat:");
+
+        jLabel16.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jLabel16.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel16.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
+        jLabel16.setText("Pilih Divisi:");
+
+        PlhDivisi.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Internal", "Eksternal", "Sosial & Masyarakat", "PSDM", "Kominfo" }));
+
+        TxtKandidatAuto.setEditable(false);
+
+        CariKandidat.setText("Cari Kandidat");
+        CariKandidat.addActionListener(this::CariKandidatActionPerformed);
+
+        BtnDaftarkan.setText("Daftarkan");
+        BtnDaftarkan.addActionListener(this::BtnDaftarkanActionPerformed);
+
+        javax.swing.GroupLayout KontainerRegistrasiSeleksiLayout = new javax.swing.GroupLayout(KontainerRegistrasiSeleksi);
+        KontainerRegistrasiSeleksi.setLayout(KontainerRegistrasiSeleksiLayout);
+        KontainerRegistrasiSeleksiLayout.setHorizontalGroup(
+            KontainerRegistrasiSeleksiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(KontainerRegistrasiSeleksiLayout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(KontainerRegistrasiSeleksiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(jLabel12, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addGroup(KontainerRegistrasiSeleksiLayout.createSequentialGroup()
+                        .addGap(134, 134, 134)
+                        .addGroup(KontainerRegistrasiSeleksiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                            .addComponent(jLabel16, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                            .addComponent(jLabel15, javax.swing.GroupLayout.PREFERRED_SIZE, 83, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addGroup(KontainerRegistrasiSeleksiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(PlhDivisi, javax.swing.GroupLayout.PREFERRED_SIZE, 271, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addGroup(KontainerRegistrasiSeleksiLayout.createSequentialGroup()
+                                .addComponent(TxtKandidatAuto, javax.swing.GroupLayout.PREFERRED_SIZE, 364, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addGap(60, 60, 60)
+                                .addComponent(CariKandidat, javax.swing.GroupLayout.PREFERRED_SIZE, 114, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                        .addGap(0, 149, Short.MAX_VALUE)))
+                .addContainerGap())
+            .addGroup(KontainerRegistrasiSeleksiLayout.createSequentialGroup()
+                .addGap(305, 305, 305)
+                .addComponent(BtnDaftarkan, javax.swing.GroupLayout.PREFERRED_SIZE, 335, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+        );
+        KontainerRegistrasiSeleksiLayout.setVerticalGroup(
+            KontainerRegistrasiSeleksiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(KontainerRegistrasiSeleksiLayout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(jLabel12)
+                .addGap(18, 18, 18)
+                .addGroup(KontainerRegistrasiSeleksiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabel15)
+                    .addComponent(TxtKandidatAuto, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(CariKandidat))
+                .addGap(18, 18, 18)
+                .addGroup(KontainerRegistrasiSeleksiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(jLabel16)
+                    .addComponent(PlhDivisi, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(22, 22, 22)
+                .addComponent(BtnDaftarkan)
+                .addContainerGap(12, Short.MAX_VALUE))
+        );
+
+        KontainerDataSeleksi.setBackground(new java.awt.Color(0, 0, 0));
+
+        jLabel13.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jLabel13.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel13.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        jLabel13.setText("Data Seleksi");
+
+        Tabel3.setModel(new javax.swing.table.DefaultTableModel(
+            new Object [][] {
+                {null, null, null, null, null, null, null},
+                {null, null, null, null, null, null, null},
+                {null, null, null, null, null, null, null},
+                {null, null, null, null, null, null, null}
+            },
+            new String [] {
+                "ID Seleksi", "NIM", "Nama Kandidat", "Divisi", "Skor ", "Status", "Pewawancara"
+            }
+        ));
+        Tabel3.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                Tabel3MouseClicked(evt);
+            }
+        });
+        jScrollPane3.setViewportView(Tabel3);
+
+        javax.swing.GroupLayout KontainerDataSeleksiLayout = new javax.swing.GroupLayout(KontainerDataSeleksi);
+        KontainerDataSeleksi.setLayout(KontainerDataSeleksiLayout);
+        KontainerDataSeleksiLayout.setHorizontalGroup(
+            KontainerDataSeleksiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(KontainerDataSeleksiLayout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(KontainerDataSeleksiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(jLabel13, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(jScrollPane3))
+                .addContainerGap())
+        );
+        KontainerDataSeleksiLayout.setVerticalGroup(
+            KontainerDataSeleksiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(KontainerDataSeleksiLayout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(jLabel13)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addComponent(jScrollPane3, javax.swing.GroupLayout.DEFAULT_SIZE, 246, Short.MAX_VALUE)
+                .addContainerGap())
+        );
+
+        KontainerPanelSkoring.setBackground(new java.awt.Color(0, 0, 0));
+
+        jLabel14.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jLabel14.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel14.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        jLabel14.setText("Panel Skoring");
+
+        jLabel17.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jLabel17.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel17.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
+        jLabel17.setText("Nama Pewawancara:");
+
+        jLabel18.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jLabel18.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel18.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
+        jLabel18.setText("Skor (0-100):");
+
+        jLabel19.setFont(new java.awt.Font("Times New Roman", 1, 14)); // NOI18N
+        jLabel19.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel19.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
+        jLabel19.setText("Status Akhir:");
+
+        TxtNamaPewawancara.addActionListener(this::TxtNamaPewawancaraActionPerformed);
+
+        PlhStatusAkhir.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Pending", "Lolos", "Tidak Lolos" }));
+
+        BtnSimpanPenilaian.setText("Simpan Penilaian");
+        BtnSimpanPenilaian.addActionListener(this::BtnSimpanPenilaianActionPerformed);
+
+        javax.swing.GroupLayout KontainerPanelSkoringLayout = new javax.swing.GroupLayout(KontainerPanelSkoring);
+        KontainerPanelSkoring.setLayout(KontainerPanelSkoringLayout);
+        KontainerPanelSkoringLayout.setHorizontalGroup(
+            KontainerPanelSkoringLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(KontainerPanelSkoringLayout.createSequentialGroup()
+                .addGroup(KontainerPanelSkoringLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(KontainerPanelSkoringLayout.createSequentialGroup()
+                        .addContainerGap()
+                        .addComponent(jLabel14, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                    .addGroup(KontainerPanelSkoringLayout.createSequentialGroup()
+                        .addGap(127, 127, 127)
+                        .addGroup(KontainerPanelSkoringLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                            .addComponent(jLabel17, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                            .addComponent(jLabel19, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                            .addComponent(jLabel18, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                        .addGap(18, 18, 18)
+                        .addGroup(KontainerPanelSkoringLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                            .addComponent(TxtNamaPewawancara)
+                            .addComponent(TxtSkor)
+                            .addGroup(KontainerPanelSkoringLayout.createSequentialGroup()
+                                .addComponent(PlhStatusAkhir, javax.swing.GroupLayout.PREFERRED_SIZE, 219, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addGap(40, 40, 40)
+                                .addComponent(BtnSimpanPenilaian, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)))
+                        .addGap(0, 0, Short.MAX_VALUE)))
+                .addContainerGap())
+        );
+        KontainerPanelSkoringLayout.setVerticalGroup(
+            KontainerPanelSkoringLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(KontainerPanelSkoringLayout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(jLabel14)
+                .addGap(18, 18, 18)
+                .addGroup(KontainerPanelSkoringLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabel17)
+                    .addComponent(TxtNamaPewawancara, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(18, 18, 18)
+                .addGroup(KontainerPanelSkoringLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabel18)
+                    .addComponent(TxtSkor, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(18, 18, 18)
+                .addGroup(KontainerPanelSkoringLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabel19)
+                    .addComponent(PlhStatusAkhir, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(BtnSimpanPenilaian))
+                .addContainerGap(33, Short.MAX_VALUE))
+        );
+
+        javax.swing.GroupLayout TabSeleksiLayout = new javax.swing.GroupLayout(TabSeleksi);
+        TabSeleksi.setLayout(TabSeleksiLayout);
+        TabSeleksiLayout.setHorizontalGroup(
+            TabSeleksiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(TabSeleksiLayout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(TabSeleksiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(KontainerRegistrasiSeleksi, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(KontainerDataSeleksi, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(KontainerPanelSkoring, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addContainerGap())
+        );
+        TabSeleksiLayout.setVerticalGroup(
+            TabSeleksiLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(TabSeleksiLayout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(KontainerRegistrasiSeleksi, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(KontainerDataSeleksi, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(KontainerPanelSkoring, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addContainerGap())
+        );
+
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(this);
         this.setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 400, Short.MAX_VALUE)
+            .addGap(0, 934, Short.MAX_VALUE)
+            .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                .addGroup(layout.createSequentialGroup()
+                    .addGap(0, 0, Short.MAX_VALUE)
+                    .addComponent(TabSeleksi, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addGap(0, 0, Short.MAX_VALUE)))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 300, Short.MAX_VALUE)
+            .addGap(0, 649, Short.MAX_VALUE)
+            .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                .addGroup(layout.createSequentialGroup()
+                    .addGap(0, 0, Short.MAX_VALUE)
+                    .addComponent(TabSeleksi, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addGap(0, 0, Short.MAX_VALUE)))
         );
     }// </editor-fold>//GEN-END:initComponents
 
+    private void CariKandidatActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_CariKandidatActionPerformed
+        /// 1. Panggil dan tampilkan JDialog (True berarti layarnya dikunci/modal)
+        DialogCariKandidat dialog = new DialogCariKandidat(null, true);
+        dialog.setLocationRelativeTo(this); // Agar pop-up muncul persis di tengah layar
+        dialog.setVisible(true);
+
+        // 2. KODE DI BAWAH INI BARU BERJALAN SETELAH DIALOG DITUTUP
+        String nim = dialog.getNimTerpilih();
+        String nama = dialog.getNamaTerpilih();
+
+        // 3. Masukkan data ke Text Field Read-only di Tab Seleksi
+        if (!nim.isEmpty()) {
+            TxtKandidatAuto.setText(nim + " - " + nama);
+            // Anda bisa menyimpan NIM asli ke variabel global tersembunyi di sini jika butuh untuk query insert nanti
+        }
+    }//GEN-LAST:event_CariKandidatActionPerformed
+
+    private void BtnDaftarkanActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_BtnDaftarkanActionPerformed
+        String dataKandidat = TxtKandidatAuto.getText(); // Contoh: "123 - Budi"
+        String dataDivisi = PlhDivisi.getSelectedItem().toString(); // Contoh: "1 - Humas"
+
+        if (dataKandidat.isEmpty() || PlhDivisi.getSelectedIndex() == 0) {
+            javax.swing.JOptionPane.showMessageDialog(this, "Pilih Kandidat dan Divisi terlebih dahulu!");
+            return;
+        }
+
+        // Memecah teks untuk mengambil NIM dan ID Divisi saja
+        String nim = dataKandidat.split(" - ")[0];
+        int idDivisi = Integer.parseInt(dataDivisi.split(" - ")[0]);
+
+        SeleksiDAO dao = new SeleksiDAO();
+        if (dao.insertPendaftaran(nim, idDivisi)) {
+            javax.swing.JOptionPane.showMessageDialog(this, "Berhasil didaftarkan ke divisi!");
+            loadDataSeleksi(); // Refresh tabel bawah
+            TxtKandidatAuto.setText(""); // Bersihkan form
+            PlhDivisi.setSelectedIndex(0);
+        } else {
+            javax.swing.JOptionPane.showMessageDialog(this, "Gagal mendaftar. Pastikan data valid.");
+        }
+    }//GEN-LAST:event_BtnDaftarkanActionPerformed
+
+    private void Tabel3MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_Tabel3MouseClicked
+        int baris = Tabel3.getSelectedRow();
+        if (baris != -1) {
+            // Ambil ID Seleksi dari kolom pertama (index 0)
+            int idSeleksiAktif = Integer.parseInt(Tabel3.getValueAt(baris, 0).toString());
+
+            // Tarik data yang ada ke form skoring
+            Object pewawancara = Tabel3.getValueAt(baris, 6);
+            Object skor = Tabel3.getValueAt(baris, 4);
+            Object status = Tabel3.getValueAt(baris, 5);
+
+            TxtNamaPewawancara.setText(pewawancara != null ? pewawancara.toString() : "");
+            TxtSkor.setText(skor != null ? skor.toString() : "0");
+            PlhStatusAkhir.setSelectedItem(status != null ? status.toString() : "Pending");
+        }
+    }//GEN-LAST:event_Tabel3MouseClicked
+
+    private void TxtNamaPewawancaraActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_TxtNamaPewawancaraActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_TxtNamaPewawancaraActionPerformed
+
+    private void BtnSimpanPenilaianActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_BtnSimpanPenilaianActionPerformed
+        int idSeleksiAktif = 0;
+        if (idSeleksiAktif == 0) {
+            javax.swing.JOptionPane.showMessageDialog(this, "Pilih baris kandidat di tabel seleksi terlebih dahulu!");
+            return;
+        }
+
+        try {
+            String pewawancara = TxtNamaPewawancara.getText();
+            int skor = Integer.parseInt(TxtSkor.getText());
+            String status = PlhStatusAkhir.getSelectedItem().toString();
+
+            // Validasi skor logis
+            if (skor < 0 || skor > 100) {
+                javax.swing.JOptionPane.showMessageDialog(this, "Skor harus 0 - 100!");
+                return;
+            }
+
+            SeleksiDAO dao = new SeleksiDAO();
+            if (dao.updatePenilaian(idSeleksiAktif, pewawancara, skor, status)) {
+                javax.swing.JOptionPane.showMessageDialog(this, "Penilaian berhasil disimpan!");
+                loadDataSeleksi(); // Refresh tabel
+
+                // Bersihkan form skoring
+                idSeleksiAktif = 0;
+                TxtNamaPewawancara.setText("");
+                TxtSkor.setText("");
+                PlhStatusAkhir.setSelectedIndex(0);
+                Tabel3.clearSelection();
+            }
+        } catch (NumberFormatException e) {
+            javax.swing.JOptionPane.showMessageDialog(this, "Kolom skor harus berupa angka!");
+        }
+    }//GEN-LAST:event_BtnSimpanPenilaianActionPerformed
+
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton BtnDaftarkan;
+    private javax.swing.JButton BtnSimpanPenilaian;
+    private javax.swing.JButton CariKandidat;
+    private javax.swing.JPanel KontainerDataSeleksi;
+    private javax.swing.JPanel KontainerPanelSkoring;
+    private javax.swing.JPanel KontainerRegistrasiSeleksi;
+    private javax.swing.JComboBox<String> PlhDivisi;
+    private javax.swing.JComboBox<String> PlhStatusAkhir;
+    private javax.swing.JPanel TabSeleksi;
+    private javax.swing.JTable Tabel3;
+    private javax.swing.JTextField TxtKandidatAuto;
+    private javax.swing.JTextField TxtNamaPewawancara;
+    private javax.swing.JTextField TxtSkor;
+    private javax.swing.JLabel jLabel12;
+    private javax.swing.JLabel jLabel13;
+    private javax.swing.JLabel jLabel14;
+    private javax.swing.JLabel jLabel15;
+    private javax.swing.JLabel jLabel16;
+    private javax.swing.JLabel jLabel17;
+    private javax.swing.JLabel jLabel18;
+    private javax.swing.JLabel jLabel19;
+    private javax.swing.JScrollPane jScrollPane3;
     // End of variables declaration//GEN-END:variables
 }
