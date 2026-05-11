@@ -287,61 +287,15 @@ public class ViewSeleksi extends javax.swing.JPanel {
     }// </editor-fold>//GEN-END:initComponents
 
     private void CariKandidatActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_CariKandidatActionPerformed
-        /// 1. Panggil dan tampilkan JDialog (True berarti layarnya dikunci/modal)
-        DialogCariKandidat dialog = new DialogCariKandidat(null, true);
-        dialog.setLocationRelativeTo(this); // Agar pop-up muncul persis di tengah layar
-        dialog.setVisible(true);
-
-        // 2. KODE DI BAWAH INI BARU BERJALAN SETELAH DIALOG DITUTUP
-        String nim = dialog.getNimTerpilih();
-        String nama = dialog.getNamaTerpilih();
-
-        // 3. Masukkan data ke Text Field Read-only di Tab Seleksi
-        if (!nim.isEmpty()) {
-            TxtKandidatAuto.setText(nim + " - " + nama);
-            // Anda bisa menyimpan NIM asli ke variabel global tersembunyi di sini jika butuh untuk query insert nanti
-        }
+        // TODO add your handling code here:
     }//GEN-LAST:event_CariKandidatActionPerformed
 
     private void BtnDaftarkanActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_BtnDaftarkanActionPerformed
-        String dataKandidat = TxtKandidatAuto.getText(); // Contoh: "123 - Budi"
-        String dataDivisi = PlhDivisi.getSelectedItem().toString(); // Contoh: "1 - Humas"
-
-        if (dataKandidat.isEmpty() || PlhDivisi.getSelectedIndex() == 0) {
-            javax.swing.JOptionPane.showMessageDialog(this, "Pilih Kandidat dan Divisi terlebih dahulu!");
-            return;
-        }
-
-        // Memecah teks untuk mengambil NIM dan ID Divisi saja
-        String nim = dataKandidat.split(" - ")[0];
-        int idDivisi = Integer.parseInt(dataDivisi.split(" - ")[0]);
-
-        SeleksiDAO dao = new SeleksiDAO();
-        if (dao.insertPendaftaran(nim, idDivisi)) {
-            javax.swing.JOptionPane.showMessageDialog(this, "Berhasil didaftarkan ke divisi!");
-            loadDataSeleksi(); // Refresh tabel bawah
-            TxtKandidatAuto.setText(""); // Bersihkan form
-            PlhDivisi.setSelectedIndex(0);
-        } else {
-            javax.swing.JOptionPane.showMessageDialog(this, "Gagal mendaftar. Pastikan data valid.");
-        }
+        // TODO add your handling code here:
     }//GEN-LAST:event_BtnDaftarkanActionPerformed
 
     private void Tabel3MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_Tabel3MouseClicked
-        int baris = Tabel3.getSelectedRow();
-        if (baris != -1) {
-            // Ambil ID Seleksi dari kolom pertama (index 0)
-            int idSeleksiAktif = Integer.parseInt(Tabel3.getValueAt(baris, 0).toString());
-
-            // Tarik data yang ada ke form skoring
-            Object pewawancara = Tabel3.getValueAt(baris, 6);
-            Object skor = Tabel3.getValueAt(baris, 4);
-            Object status = Tabel3.getValueAt(baris, 5);
-
-            TxtNamaPewawancara.setText(pewawancara != null ? pewawancara.toString() : "");
-            TxtSkor.setText(skor != null ? skor.toString() : "0");
-            PlhStatusAkhir.setSelectedItem(status != null ? status.toString() : "Pending");
-        }
+        // TODO add your handling code here:
     }//GEN-LAST:event_Tabel3MouseClicked
 
     private void TxtNamaPewawancaraActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_TxtNamaPewawancaraActionPerformed
@@ -349,38 +303,7 @@ public class ViewSeleksi extends javax.swing.JPanel {
     }//GEN-LAST:event_TxtNamaPewawancaraActionPerformed
 
     private void BtnSimpanPenilaianActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_BtnSimpanPenilaianActionPerformed
-        int idSeleksiAktif = 0;
-        if (idSeleksiAktif == 0) {
-            javax.swing.JOptionPane.showMessageDialog(this, "Pilih baris kandidat di tabel seleksi terlebih dahulu!");
-            return;
-        }
-
-        try {
-            String pewawancara = TxtNamaPewawancara.getText();
-            int skor = Integer.parseInt(TxtSkor.getText());
-            String status = PlhStatusAkhir.getSelectedItem().toString();
-
-            // Validasi skor logis
-            if (skor < 0 || skor > 100) {
-                javax.swing.JOptionPane.showMessageDialog(this, "Skor harus 0 - 100!");
-                return;
-            }
-
-            SeleksiDAO dao = new SeleksiDAO();
-            if (dao.updatePenilaian(idSeleksiAktif, pewawancara, skor, status)) {
-                javax.swing.JOptionPane.showMessageDialog(this, "Penilaian berhasil disimpan!");
-                loadDataSeleksi(); // Refresh tabel
-
-                // Bersihkan form skoring
-                idSeleksiAktif = 0;
-                TxtNamaPewawancara.setText("");
-                TxtSkor.setText("");
-                PlhStatusAkhir.setSelectedIndex(0);
-                Tabel3.clearSelection();
-            }
-        } catch (NumberFormatException e) {
-            javax.swing.JOptionPane.showMessageDialog(this, "Kolom skor harus berupa angka!");
-        }
+        // TODO add your handling code here:
     }//GEN-LAST:event_BtnSimpanPenilaianActionPerformed
 
 

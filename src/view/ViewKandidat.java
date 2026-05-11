@@ -225,87 +225,23 @@ public class ViewKandidat extends javax.swing.JPanel {
     }// </editor-fold>//GEN-END:initComponents
 
     private void BtnSimpanActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_BtnSimpanActionPerformed
-        // 1. Validasi Input Kosong
-        if (TxtNIM.getText().trim().isEmpty() || TxtNama.getText().trim().isEmpty() || TxtJurusan.getText().trim().isEmpty()) {
-            javax.swing.JOptionPane.showMessageDialog(this, "Kesalahan: Semua kolom (NIM, Nama, Jurusan) wajib diisi!");
-            return; // Hentikan proses
-        }
-
-        // 2. Tangkap data dari UI dan masukkan ke Model
-        Kandidat k = new Kandidat(TxtNIM.getText(), TxtNama.getText(), TxtJurusan.getText());
-        KandidatDAO dao = new KandidatDAO();
-
-        // 3. Eksekusi query Insert
-        if (dao.insert(k)) {
-            javax.swing.JOptionPane.showMessageDialog(this, "Data Kandidat berhasil disimpan!");
-            loadDataKandidat(); // Refresh tabel
-            bersihkanFormKandidat(); // Kosongkan form
-        } else {
-            javax.swing.JOptionPane.showMessageDialog(this, "Gagal menyimpan data. Pastikan NIM belum terdaftar.");
-        }
+        // TODO add your handling code here:
     }//GEN-LAST:event_BtnSimpanActionPerformed
 
     private void BtnEditActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_BtnEditActionPerformed
-        if (TxtNIM.getText().trim().isEmpty()) {
-            javax.swing.JOptionPane.showMessageDialog(this, "Pilih data dari tabel terlebih dahulu untuk diedit!");
-            return;
-        }
-
-        Kandidat k = new Kandidat(TxtNIM.getText(), TxtNama.getText(), TxtJurusan.getText());
-        KandidatDAO dao = new KandidatDAO();
-
-        if (dao.update(k)) {
-            javax.swing.JOptionPane.showMessageDialog(this, "Data Kandidat berhasil diperbarui!");
-            loadDataKandidat();
-            bersihkanFormKandidat();
-        } else {
-            javax.swing.JOptionPane.showMessageDialog(this, "Gagal memperbarui data.");
-        }
+        // TODO add your handling code here:
     }//GEN-LAST:event_BtnEditActionPerformed
 
     private void BtnBatalActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_BtnBatalActionPerformed
-        bersihkanFormKandidat();
+        // TODO add your handling code here:
     }//GEN-LAST:event_BtnBatalActionPerformed
 
     private void BtnHapusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_BtnHapusActionPerformed
-        String nim = TxtNIM.getText().trim();
-        if (nim.isEmpty()) {
-            javax.swing.JOptionPane.showMessageDialog(this, "Pilih data dari tabel terlebih dahulu untuk dihapus!");
-            return;
-        }
-
-        // Dialog Konfirmasi Tingkat Tinggi
-        int konfirmasi = javax.swing.JOptionPane.showConfirmDialog(this,
-            "PERINGATAN: Menghapus kandidat ini juga akan MENGHAPUS PERMANEN seluruh riwayat pendaftaran dan seleksinya. \n\nApakah Anda sangat yakin?",
-            "Konfirmasi Hapus Data",
-            javax.swing.JOptionPane.YES_NO_OPTION,
-            javax.swing.JOptionPane.WARNING_MESSAGE);
-
-        if (konfirmasi == javax.swing.JOptionPane.YES_OPTION) {
-            KandidatDAO dao = new KandidatDAO();
-            if (dao.delete(nim)) {
-                javax.swing.JOptionPane.showMessageDialog(this, "Data beserta riwayat seleksinya berhasil dihapus.");
-                loadDataKandidat();
-                bersihkanFormKandidat();
-            } else {
-                javax.swing.JOptionPane.showMessageDialog(this, "Gagal menghapus data.");
-            }
-        }
+        // TODO add your handling code here:
     }//GEN-LAST:event_BtnHapusActionPerformed
 
     private void Tabel1MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_Tabel1MouseClicked
-        int baris = Tabel1.getSelectedRow();
-
-        if (baris != -1) {
-            // 2. Tarik data dari tabel (urutan kolom: 0=NIM, 1=Nama, 2=Jurusan)
-            TxtNIM.setText(Tabel1.getValueAt(baris, 0).toString());
-            TxtNama.setText(Tabel1.getValueAt(baris, 1).toString());
-            TxtJurusan.setText(Tabel1.getValueAt(baris, 2).toString());
-
-            // 3. KUNCI KOLOM NIM (Sangat Krusial!)
-            // NIM adalah Primary Key. Jika NIM diubah saat edit, query UPDATE akan gagal menemukan datanya.
-            TxtNIM.setEnabled(false);
-        }
+        // TODO add your handling code here:
     }//GEN-LAST:event_Tabel1MouseClicked
 
 

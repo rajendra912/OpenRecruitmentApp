@@ -179,19 +179,11 @@ public class DialogCari extends javax.swing.JDialog {
     }// </editor-fold>//GEN-END:initComponents
 
     private void jTextField1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTextField1ActionPerformed
-        cariData(jTextField1.getText());
+        // TODO add your handling code here:
     }//GEN-LAST:event_jTextField1ActionPerformed
 
     private void jTable1MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_jTable1MouseClicked
-        int baris = jTable1.getSelectedRow();
-        if (baris != -1) {
-            // Ambil NIM dan Nama dari baris yang diklik
-            nimTerpilih = jTable1.getValueAt(baris, 0).toString();
-            namaTerpilih = jTable1.getValueAt(baris, 1).toString();
-
-            // Tutup pop-up secara otomatis setelah memilih
-            this.dispose();
-        }
+        // TODO add your handling code here:
     }//GEN-LAST:event_jTable1MouseClicked
 
     private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed

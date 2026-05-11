@@ -225,112 +225,23 @@ public class ViewDivisi extends javax.swing.JPanel {
     }// </editor-fold>//GEN-END:initComponents
 
     private void BtnSimpan2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_BtnSimpan2ActionPerformed
-        // 1. Validasi Input Kosong
-        if (TxtNIM.getText().trim().isEmpty() || TxtNama.getText().trim().isEmpty() || TxtJurusan.getText().trim().isEmpty()) {
-            javax.swing.JOptionPane.showMessageDialog(this, "Kesalahan: Semua kolom (NIM, Nama, Jurusan) wajib diisi!");
-            return; // Hentikan proses
-        }
-
-        // 2. Tangkap data dari UI dan masukkan ke Model
-        Kandidat k = new Kandidat(TxtNIM.getText(), TxtNama.getText(), TxtJurusan.getText());
-        KandidatDAO dao = new KandidatDAO();
-
-        // 3. Eksekusi query Insert
-        if (dao.insert(k)) {
-            javax.swing.JOptionPane.showMessageDialog(this, "Data Kandidat berhasil disimpan!");
-            loadDataKandidat(); // Refresh tabel
-            bersihkanFormKandidat(); // Kosongkan form
-        } else {
-            javax.swing.JOptionPane.showMessageDialog(this, "Gagal menyimpan data. Pastikan NIM belum terdaftar.");
-        }
-        try {
-            int kuota = Integer.parseInt(TxtKuota.getText());
-            Divisi d = new Divisi(0, TxtNamaDivisi.getText(), kuota); // 0 karena Auto Increment
-            if (new DivisiDAO().insert(d)) {
-                javax.swing.JOptionPane.showMessageDialog(this, "Berhasil disimpan!");
-                loadDataDivisi(); bersihkanFormDivisi(); loadComboBoxDivisi(); // Refresh dropdown seleksi
-            }
-        } catch (NumberFormatException e) {
-            javax.swing.JOptionPane.showMessageDialog(this, "Kuota harus berupa angka bulat!");
-        }
+        // TODO add your handling code here:
     }//GEN-LAST:event_BtnSimpan2ActionPerformed
 
     private void BtnEdit2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_BtnEdit2ActionPerformed
-        if (TxtNIM.getText().trim().isEmpty()) {
-            javax.swing.JOptionPane.showMessageDialog(this, "Pilih data dari tabel terlebih dahulu untuk diedit!");
-            return;
-        }
-
-        Kandidat k = new Kandidat(TxtNIM.getText(), TxtNama.getText(), TxtJurusan.getText());
-        KandidatDAO dao = new KandidatDAO();
-
-        if (dao.update(k)) {
-            javax.swing.JOptionPane.showMessageDialog(this, "Data Kandidat berhasil diperbarui!");
-            loadDataKandidat();
-            bersihkanFormKandidat();
-        } else {
-            javax.swing.JOptionPane.showMessageDialog(this, "Gagal memperbarui data.");
-        }
-        try {
-            int id = Integer.parseInt(TxtIdDivisi.getText());
-            int kuota = Integer.parseInt(TxtKuota.getText());
-            Divisi d = new Divisi(id, TxtNamaDivisi.getText(), kuota);
-            if (new DivisiDAO().update(d)) {
-                javax.swing.JOptionPane.showMessageDialog(this, "Berhasil diperbarui!");
-                loadDataDivisi(); bersihkanFormDivisi(); loadComboBoxDivisi();
-            }
-        } catch (Exception e) {
-            javax.swing.JOptionPane.showMessageDialog(this, "Pilih data dari tabel dan pastikan kuota berupa angka!");
-        }
+        // TODO add your handling code here:
     }//GEN-LAST:event_BtnEdit2ActionPerformed
 
     private void BtnBatal2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_BtnBatal2ActionPerformed
-        bersihkanFormKandidat();
-        bersihkanFormDivisi();
+        // TODO add your handling code here:
     }//GEN-LAST:event_BtnBatal2ActionPerformed
 
     private void BtnHapus2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_BtnHapus2ActionPerformed
-        String nim = TxtNIM.getText().trim();
-        if (nim.isEmpty()) {
-            javax.swing.JOptionPane.showMessageDialog(this, "Pilih data dari tabel terlebih dahulu untuk dihapus!");
-            return;
-        }
-
-        // Dialog Konfirmasi Tingkat Tinggi
-        int konfirmasi = javax.swing.JOptionPane.showConfirmDialog(this,
-            "PERINGATAN: Menghapus kandidat ini juga akan MENGHAPUS PERMANEN seluruh riwayat pendaftaran dan seleksinya. \n\nApakah Anda sangat yakin?",
-            "Konfirmasi Hapus Data",
-            javax.swing.JOptionPane.YES_NO_OPTION,
-            javax.swing.JOptionPane.WARNING_MESSAGE);
-
-        if (konfirmasi == javax.swing.JOptionPane.YES_OPTION) {
-            KandidatDAO dao = new KandidatDAO();
-            if (dao.delete(nim)) {
-                javax.swing.JOptionPane.showMessageDialog(this, "Data beserta riwayat seleksinya berhasil dihapus.");
-                loadDataKandidat();
-                bersihkanFormKandidat();
-            } else {
-                javax.swing.JOptionPane.showMessageDialog(this, "Gagal menghapus data.");
-            }
-        }
-        if (TxtIdDivisi.getText().isEmpty()) return;
-        if (konfirmasi == javax.swing.JOptionPane.YES_OPTION) {
-            int id = Integer.parseInt(TxtIdDivisi.getText());
-            if (new DivisiDAO().delete(id)) {
-                javax.swing.JOptionPane.showMessageDialog(this, "Divisi terhapus.");
-                loadDataDivisi(); bersihkanFormDivisi(); loadComboBoxDivisi();
-            }
-        }
+        // TODO add your handling code here:
     }//GEN-LAST:event_BtnHapus2ActionPerformed
 
     private void Tabel2MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_Tabel2MouseClicked
-        int baris = Tabel2.getSelectedRow();
-        if (baris != -1) {
-            TxtIdDivisi.setText(Tabel2.getValueAt(baris, 0).toString());
-            TxtNamaDivisi.setText(Tabel2.getValueAt(baris, 1).toString());
-            TxtKuota.setText(Tabel2.getValueAt(baris, 2).toString());
-            TxtIdDivisi.setEnabled(false); // Kunci ID
-        }
+        // TODO add your handling code here:
     }//GEN-LAST:event_Tabel2MouseClicked
 
 
