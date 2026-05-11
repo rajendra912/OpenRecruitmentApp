@@ -13,6 +13,10 @@ public class Kandidat {
     private String nama_lengkap;
     private String jurusan;
 
+    public Kandidat(String string, String string0, String string1) {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+    }
+
     public String getNim() {
         return nim;
     }
@@ -35,6 +39,10 @@ public class Kandidat {
 
     public void setJurusan(String jurusan) {
         this.jurusan = jurusan;
+    }
+
+    public String getNamaLengkap() {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
     }
     
 }
